@@ -54,12 +54,12 @@ Files: [IP plan screenshot](Network/Server IP Configuration.png) ·
 
 | # | Symptom | Diagnosis | Fix | Jira ticket |
 |---|---|---|---|---|
-| 1 | [Screenshot](Tickets/T1/T1-symptom.png) | [Screenshot](Tickets/T1/T1-diagnosis.png) | [Screenshot](Tickets/T1/T1-fixed.png) | 
-| 2 | [Screenshot](Tickets/T2/T2-symptom.png) | [Screenshot](Tickets/T2/T2-diagnosis.png) | [Screenshot](Tickets/T2/T2-fixed.png) | 
-| 3 | [Screenshot](Tickets/T3/T3-symptom.png) | [Screenshot](Tickets/T3/T3-diagnosis.png) | [Screenshot](Tickets/T3/T3-fixed.png) | 
-| 4 | [Screenshot](Tickets/T4/T4-symptom.png) | [Screenshot](Tickets/T4/T4-diagnosis.png) | [Screenshot](Tickets/T4/T4-fixed.png) | 
-| 5 | [Screenshot](Tickets/T5/T5-symptom.png) | [Screenshot](Tickets/T5/T5-diagnosis.png) | [Screenshot](Tickets/T5/T5-fixed.png) | 
-| 6 | [Screenshot](Tickets/T6/T6-symptom.png) | [Screenshot](Tickets/T6/T6-diagnosis.png) | [Screenshot](Tickets/T6/T6-fixed.png) | 
+| 1 | [Screenshot](Tickets/T1/T1-Symptom.png) | [Screenshot](Tickets/T1/T1-Diagnosis.png) | [Screenshot](Tickets/T1/T1-Fixed.png) | 
+| 2 | [Screenshot](Tickets/T2/T2-Symptom.png) | [Screenshot](Tickets/T2/T2-Diagnosis.png) | [Screenshot](Tickets/T2/T2-Fixed.png) | 
+| 3 | [Screenshot](Tickets/T3/T3-Symptom.png) | [Screenshot](Tickets/T3/T3-Diagnosis.png) | [Screenshot](Tickets/T3/T3-Fixed.png) | 
+| 4 | [Screenshot](Tickets/T4/T4-Symptom.png) | [Screenshot](Tickets/T4/T4-Diagnosis.png) | [Screenshot](Tickets/T4/T4-Fixed.png) | 
+| 5 | [Screenshot](Tickets/T5/T5-Symptom.png) | [Screenshot](Tickets/T5/T5-Diagnosis.png) | [Screenshot](Tickets/T5/T5-Fixed.png) | 
+| 6 | [Screenshot](Tickets/T6/T6-Symptom.png) | [Screenshot](Tickets/T6/T6-Diagnosis.png) | [Screenshot](Tickets/T6/T6-Fixed.png) | 
 | 7 | [Evidence](Tickets/T7/T7-Evidence.png) | n/a (escalated) | n/a (escalated) | 
 
 ### Featured ticket: #2, whole office offline
