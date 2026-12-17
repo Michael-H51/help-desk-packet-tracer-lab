@@ -20,7 +20,7 @@ Cisco Packet Tracer · Jira Service Management (free plan) · GitHub · Snipping
 A 15-person dental office with a router, switch, server (DNS and web),
 4 PCs, a printer, a wireless access point, and a phone.
 
-![Network diagram](Network/Full Topology.png)
+![Network diagram](HelpDeskLab/Network/Full Topology.png)
 
 | Device | Address |
 |---|---|
@@ -29,7 +29,7 @@ A 15-person dental office with a router, switch, server (DNS and web),
 | Printer | 192.168.10.20 (static) |
 | PCs and phone | DHCP (192.168.10.21+) |
 
-Files: [IP plan screenshot](Network/Server IP Configuration.png) ·
+Files: [IP plan screenshot](HelpDeskLab/Network/Server IP Configuration.png) ·
 [Working network (.pkt)](HelpDeskLab/Network/contoso-office-working.pkt) ·
 [Lab with tickets (.pkt)](HelpDeskLab/Network/contoso-tickets.pkt)
 
@@ -91,8 +91,6 @@ Screenshots: [Symptom](HelpDeskLab/Tickets/T2/T2-symptom.png) ·
   the router and network path before the PC itself.
 - Pinging by IP and then by name quickly separates a connectivity problem
   from a DNS problem.
-- [Add one about something that went wrong and how you worked through it.]
-- [Add one about writing for non-technical users or knowing when to escalate.]
 
 ## What I'd do next
 - Add VLANs to separate Reception and Billing
