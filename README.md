@@ -20,7 +20,7 @@ Cisco Packet Tracer · Jira Service Management (free plan) · GitHub · Snipping
 A 15-person dental office with a router, switch, server (DNS and web),
 4 PCs, a printer, a wireless access point, and a phone.
 
-![Network diagram](HelpDeskLab/Network/Full Topology.png)
+![Network diagram](HelpDeskLab/Network/FullTopology.png)
 
 | Device | Address |
 |---|---|
@@ -29,7 +29,7 @@ A 15-person dental office with a router, switch, server (DNS and web),
 | Printer | 192.168.10.20 (static) |
 | PCs and phone | DHCP (192.168.10.21+) |
 
-Files: [IP plan screenshot](HelpDeskLab/Network/Server IP Configuration.png) ·
+Files: [IP plan screenshot](HelpDeskLab/Network/ServerIPConfiguration.png) ·
 [Working network (.pkt)](HelpDeskLab/Network/contoso-office-working.pkt) ·
 [Lab with tickets (.pkt)](HelpDeskLab/Network/contoso-tickets.pkt)
 
