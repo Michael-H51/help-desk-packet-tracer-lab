@@ -30,13 +30,13 @@ A 15-person dental office with a router, switch, server (DNS and web),
 | PCs and phone | DHCP (192.168.10.21+) |
 
 Files: [IP plan screenshot](Network/Server IP Configuration.png) ·
-[Working network (.pkt)](Network/contoso-office-working.pkt) ·
-[Lab with tickets (.pkt)](Network/contoso-tickets.pkt)
+[Working network (.pkt)](HelpDeskLab/Network/contoso-office-working.pkt) ·
+[Lab with tickets (.pkt)](HelpDeskLab/Network/contoso-tickets.pkt)
 
 *The .pkt files open in Cisco Packet Tracer.*
 
 ## Ticket queue
-![Jira queue showing all 7 tickets](Tickets/Ticket-List.png)
+![Jira queue showing all 7 tickets](HelpDeskLab/Tickets/Ticket-List.png)
 
 ## Ticket log
 
@@ -54,13 +54,13 @@ Files: [IP plan screenshot](Network/Server IP Configuration.png) ·
 
 | # | Symptom | Diagnosis | Fix | Jira ticket |
 |---|---|---|---|---|
-| 1 | [Screenshot](Tickets/T1/T1-Symptom.png) | [Screenshot](Tickets/T1/T1-Diagnosis.png) | [Screenshot](Tickets/T1/T1-Fixed.png) | 
-| 2 | [Screenshot](Tickets/T2/T2-Symptom.png) | [Screenshot](Tickets/T2/T2-Diagnosis.png) | [Screenshot](Tickets/T2/T2-Fixed.png) | 
-| 3 | [Screenshot](Tickets/T3/T3-Symptom.png) | [Screenshot](Tickets/T3/T3-Diagnosis.png) | [Screenshot](Tickets/T3/T3-Fixed.png) | 
-| 4 | [Screenshot](Tickets/T4/T4-Symptom.png) | [Screenshot](Tickets/T4/T4-Diagnosis.png) | [Screenshot](Tickets/T4/T4-Fixed.png) | 
-| 5 | [Screenshot](Tickets/T5/T5-Symptom.png) | [Screenshot](Tickets/T5/T5-Diagnosis.png) | [Screenshot](Tickets/T5/T5-Fixed.png) | 
-| 6 | [Screenshot](Tickets/T6/T6-Symptom.png) | [Screenshot](Tickets/T6/T6-Diagnosis.png) | [Screenshot](Tickets/T6/T6-Fixed.png) | 
-| 7 | [Evidence](Tickets/T7/T7-Evidence.png) | n/a (escalated) | n/a (escalated) | 
+| 1 | [Screenshot](HelpDeskLab/Tickets/T1/T1-Symptom.png) | [Screenshot](HelpDeskLab/Tickets/T1/T1-Diagnosis.png) | [Screenshot](HelpDeskLab/Tickets/T1/T1-Fixed.png) | 
+| 2 | [Screenshot](HelpDeskLab/Tickets/T2/T2-Symptom.png) | [Screenshot](HelpDeskLab/Tickets/T2/T2-Diagnosis.png) | [Screenshot](HelpDeskLab/Tickets/T2/T2-Fixed.png) | 
+| 3 | [Screenshot](HelpDeskLab/Tickets/T3/T3-Symptom.png) | [Screenshot](HelpDeskLab/Tickets/T3/T3-Diagnosis.png) | [Screenshot](HelpDeskLab/Tickets/T3/T3-Fixed.png) | 
+| 4 | [Screenshot](HelpDeskLab/Tickets/T4/T4-Symptom.png) | [Screenshot](HelpDeskLab/Tickets/T4/T4-Diagnosis.png) | [Screenshot](HelpDeskLab/Tickets/T4/T4-Fixed.png) | 
+| 5 | [Screenshot](HelpDeskLab/Tickets/T5/T5-Symptom.png) | [Screenshot](HelpDeskLab/Tickets/T5/T5-Diagnosis.png) | [Screenshot](HelpDeskLab/Tickets/T5/T5-Fixed.png) | 
+| 6 | [Screenshot](HelpDeskLab/Tickets/T6/T6-Symptom.png) | [Screenshot](HelpDeskLab/Tickets/T6/T6-Diagnosis.png) | [Screenshot](HelpDeskLab/Tickets/T6/T6-Fixed.png) | 
+| 7 | [Evidence](HelpDeskLab/Tickets/T7/T7-Evidence.png) | n/a (escalated) | n/a (escalated) | 
 
 ### Featured ticket: #2, whole office offline
 **Report:** "All of our computers lost the network at the same time.
@@ -74,17 +74,17 @@ LAN interface was administratively down.
 **Result:** I re-enabled the interface, renewed the IP address on two PCs,
 and confirmed they got 192.168.10.x addresses and could load the intranet.
 
-Screenshots: [Symptom](Tickets/T2/T2-symptom.png) ·
-[Diagnosis](Tickets/T2/T2-diagnosis.png) ·
-[Fix](Tickets/T2/T2-fixed.png)
+Screenshots: [Symptom](HelpDeskLab/Tickets/T2/T2-symptom.png) ·
+[Diagnosis](HelpDeskLab/Tickets/T2/T2-diagnosis.png) ·
+[Fix](HelpDeskLab/Tickets/T2/T2-fixed.png)
 
 ## Knowledge base
 
 | Article | Related tickets |
 |---|---|
-| [KB-001: No network connection](KnowledgeBase/KB-001-no-network.md) | 1, 2, 4 |
-| [KB-002: Website won't load](KnowledgeBase/KB-002-website-wont-load.md) | 3 |
-| [KB-003: Connecting to office Wi-Fi](KnowledgeBase/KB-003-office-wifi.md) | 6 |
+| [KB-001: No network connection](HelpDeskLab/KnowledgeBase/KB-001-no-network.md) | 1, 2, 4 |
+| [KB-002: Website won't load](HelpDeskLab/KnowledgeBase/KB-002-website-wont-load.md) | 3 |
+| [KB-003: Connecting to office Wi-Fi](HelpDeskLab/KnowledgeBase/KB-003-office-wifi.md) | 6 |
 
 ## What I learned
 - A 169.254 address means a PC can't reach DHCP, which tells me to check
