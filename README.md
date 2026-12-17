@@ -18,7 +18,7 @@ Cisco Packet Tracer · Jira Service Management (free plan) · GitHub · Snipping
 
 ## The environment
 A 15-person dental office with a router, switch, server (DNS and web),
-4 PCs, a printer, and a wireless access point.
+4 PCs, a printer, a wireless access point, and a phone.
 
 ![Network diagram](Network/Full Topology.png)
 
@@ -29,24 +29,57 @@ A 15-person dental office with a router, switch, server (DNS and web),
 | Printer | 192.168.10.20 (static) |
 | PCs and phone | DHCP (192.168.10.21+) |
 
+Files: [IP plan screenshot](Network/Server IP Configuration.png) ·
+[Working network (.pkt)](Network/contoso-office-working.pkt) ·
+[Lab with tickets (.pkt)](Network/contoso-tickets.pkt)
+
+*The .pkt files open in Cisco Packet Tracer.*
+
+## Ticket queue
+![Jira queue showing all 7 tickets](Tickets/Ticket-List.png)
+
 ## Ticket log
 
-| # | Issue | Priority | Root cause | Details |
-|---|---|---|---|---|
-| 1 | No network on one PC | Medium | Switch port shut down | [View](Tickets/T1) |
-| 2 | Whole office offline | Highest | Router interface shut down (DHCP unreachable) | [View](Tickets/T2) |
-| 3 | Intranet won't load | Medium | No DNS server set on PC | [View](Tickets/T3) |
-| 4 | Can't reach server/printer | Medium | Wrong subnet mask | [View](Tickets/T4) |
-| 5 | Printer not responding | Medium | Printer IP on wrong network | [View](Tickets/T5) |
-| 6 | Phone won't join Wi-Fi | Low | Wrong passphrase | [View](Tickets/T6) |
-| 7 | Router drops repeatedly | High | Escalated to tier 2 | [View](Tickets/T7) |
+| # | Issue | Priority | Root cause |
+|---|---|---|---|
+| 1 | No network on one PC | Medium | Switch port shut down |
+| 2 | Whole office offline | Highest | Router interface shut down (DHCP unreachable) |
+| 3 | Intranet won't load | Medium | No DNS server set on PC |
+| 4 | Can't reach server/printer | Medium | Wrong subnet mask |
+| 5 | Printer not responding | Medium | Printer IP on wrong network |
+| 6 | Phone won't join Wi-Fi | Low | Wrong Wi-Fi passphrase |
+| 7 | Router drops repeatedly | High | Escalated to tier 2 |
 
-### Featured ticket: [pick your favorite, probably #2 or #3]
-**Report:** "[paste the user's words]"
-**What I did:** [3-4 sentences on how you narrowed it down]
-**Result:** [fix and how you verified it]
+### Evidence for each ticket
+
+| # | Symptom | Diagnosis | Fix | Jira ticket |
+|---|---|---|---|---|
+| 1 | [Screenshot](Tickets/T1/T1-symptom.png) | [Screenshot](Tickets/T1/T1-diagnosis.png) | [Screenshot](Tickets/T1/T1-fixed.png) | 
+| 2 | [Screenshot](Tickets/T2/T2-symptom.png) | [Screenshot](Tickets/T2/T2-diagnosis.png) | [Screenshot](Tickets/T2/T2-fixed.png) | 
+| 3 | [Screenshot](Tickets/T3/T3-symptom.png) | [Screenshot](Tickets/T3/T3-diagnosis.png) | [Screenshot](Tickets/T3/T3-fixed.png) | 
+| 4 | [Screenshot](Tickets/T4/T4-symptom.png) | [Screenshot](Tickets/T4/T4-diagnosis.png) | [Screenshot](Tickets/T4/T4-fixed.png) | 
+| 5 | [Screenshot](Tickets/T5/T5-symptom.png) | [Screenshot](Tickets/T5/T5-diagnosis.png) | [Screenshot](Tickets/T5/T5-fixed.png) | 
+| 6 | [Screenshot](Tickets/T6/T6-symptom.png) | [Screenshot](Tickets/T6/T6-diagnosis.png) | [Screenshot](Tickets/T6/T6-fixed.png) | 
+| 7 | [Evidence](Tickets/T7/T7-Evidence.png) | n/a (escalated) | n/a (escalated) | 
+
+### Featured ticket: #2, whole office offline
+**Report:** "All of our computers lost the network at the same time.
+Nobody can work right now."
+
+**What I did:** I confirmed the problem hit more than one PC, so it wasn't
+a single-computer issue. `ipconfig` showed a 169.254.x.x address, which
+means a PC can't reach a DHCP server. I checked the router and found its
+LAN interface was administratively down.
+
+**Result:** I re-enabled the interface, renewed the IP address on two PCs,
+and confirmed they got 192.168.10.x addresses and could load the intranet.
+
+Screenshots: [Symptom](Tickets/T2/T2-symptom.png) ·
+[Diagnosis](Tickets/T2/T2-diagnosis.png) ·
+[Fix](Tickets/T2/T2-fixed.png)
 
 ## Knowledge base
+
 | Article | Related tickets |
 |---|---|
 | [KB-001: No network connection](KnowledgeBase/KB-001-no-network.md) | 1, 2, 4 |
@@ -54,13 +87,16 @@ A 15-person dental office with a router, switch, server (DNS and web),
 | [KB-003: Connecting to office Wi-Fi](KnowledgeBase/KB-003-office-wifi.md) | 6 |
 
 ## What I learned
-- [Something specific, e.g. "A 169.254 address means the PC can't reach DHCP, which told me where to look first."]
-- [Something about communicating with users or escalating]
-- [Something that went wrong and how you worked through it]
+- A 169.254 address means a PC can't reach DHCP, which tells me to check
+  the router and network path before the PC itself.
+- Pinging by IP and then by name quickly separates a connectivity problem
+  from a DNS problem.
+- [Add one about something that went wrong and how you worked through it.]
+- [Add one about writing for non-technical users or knowing when to escalate.]
 
 ## What I'd do next
 - Add VLANs to separate Reception and Billing
-- Build a Windows Server with Active Directory (Hyper-V or VMware) and practice account tickets
+- Build a Windows Server with Active Directory and practice account tickets
 - Add Linux command-line practice with WSL
 
 *All names, addresses, and data in this project are fictional.*
