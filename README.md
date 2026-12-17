@@ -20,7 +20,7 @@ Cisco Packet Tracer · Jira Service Management (free plan) · GitHub · Snipping
 A 15-person dental office with a router, switch, server (DNS and web),
 4 PCs, a printer, a wireless access point, and a phone.
 
-![Network diagram](HelpDeskLab/Network/FullTopology.png)
+![Network diagram](HelpDeskLab/Network/fulltopology.png)
 
 | Device | Address |
 |---|---|
@@ -29,7 +29,7 @@ A 15-person dental office with a router, switch, server (DNS and web),
 | Printer | 192.168.10.20 (static) |
 | PCs and phone | DHCP (192.168.10.21+) |
 
-Files: [IP plan screenshot](HelpDeskLab/Network/ServerIPConfiguration.png) ·
+Files: [IP plan screenshot](HelpDeskLab/Network/serveripplan.png) ·
 [Working network (.pkt)](HelpDeskLab/Network/contoso-office-working.pkt) ·
 [Lab with tickets (.pkt)](HelpDeskLab/Network/contoso-tickets.pkt)
 
@@ -74,9 +74,9 @@ LAN interface was administratively down.
 **Result:** I re-enabled the interface, renewed the IP address on two PCs,
 and confirmed they got 192.168.10.x addresses and could load the intranet.
 
-Screenshots: [Symptom](HelpDeskLab/Tickets/T2/T2-symptom.png) ·
-[Diagnosis](HelpDeskLab/Tickets/T2/T2-diagnosis.png) ·
-[Fix](HelpDeskLab/Tickets/T2/T2-fixed.png)
+Screenshots: [Symptom](HelpDeskLab/Tickets/T2/T2-Symptom.png) ·
+[Diagnosis](HelpDeskLab/Tickets/T2/T2-Diagnosis.png) ·
+[Fix](HelpDeskLab/Tickets/T2/T2-Fixed.png)
 
 ## Knowledge base
 
